@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: book-flash-reader
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 run.py --host 0.0.0.0 --port $PORT --no-browser
